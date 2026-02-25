@@ -1,0 +1,50 @@
+# Fenton 2025 Percentile Tables
+
+Percentile lookup tables for premature infant growth measurements (weight, length, head circumference) based on the **Fenton 2025** growth charts, at **daily gestational age resolution** from 22+0 to 50+0 weeks.
+
+## Why
+
+Existing tools (e.g. peditools.org/fenton2025) perform value → percentile lookups. This project generates the **reverse**: percentile → value tables, so clinicians can quickly see what the 3rd, 10th, 25th, 50th, 75th, 90th, and 97th percentile values are at each gestational age.
+
+## Data Source
+
+LMS parameters from:
+
+> Fenton TR, et al. "2025 Fenton Growth Chart Clinical Calculator v1.1.xlsx", University of Calgary.
+> CSV extract: https://opendataarchive.github.io/raw-data/fenton2025_lmsdata.csv
+
+The CSV contains 1150 rows with daily resolution (1/7 week steps), covering 22.5–50 weeks gestational age, for boys and girls, across weight (kg), length (cm), and head circumference (cm).
+
+## Mathematical Method
+
+Values are computed from LMS parameters using the standard LMS method:
+
+- When **L ≠ 0**: `X = M × (1 + L × S × Z)^(1/L)`
+- When **L = 0**: `X = M × exp(S × Z)`
+
+Where **Z** is the z-score corresponding to each percentile (e.g. Z = −1.88079 for P3, Z = 0 for P50, Z = 1.88079 for P97).
+
+Reference: Cole TJ, Green PJ. "Smoothing reference centile curves: the LMS method and penalized likelihood." *Statistics in Medicine* 1992;11(10):1305–1319.
+
+## Usage
+
+Requirements: Python 3.7+ with `scipy`.
+
+```bash
+pip install scipy
+python generate_percentiles.py
+```
+
+## Output Files
+
+Generated in the `output/` directory:
+
+| File | Description |
+|---|---|
+| `all_percentiles.csv` | Combined table for both sexes |
+| `boys_percentiles.csv` | Boys only |
+| `girls_percentiles.csv` | Girls only |
+
+Columns: `gender`, `measure`, `measure_units`, `age_weeks`, `age_display`, `P3`, `P10`, `P25`, `P50`, `P75`, `P90`, `P97`
+
+The `age_display` column shows gestational age in `weeks+days` format (e.g. `28+3`).
