@@ -70,9 +70,13 @@ td.p50 { color: var(--gray-900); font-weight: 600; } td.p75 { color: #15803d; } 
   .measure-tables { grid-template-columns: 1fr; }
   .form-row { flex-direction: column; }
 }
+.github-ribbon { position: absolute; top: 0; right: 0; overflow: hidden; width: 150px; height: 150px; z-index: 100; pointer-events: none; }
+.github-ribbon a { display: block; position: absolute; width: 200px; padding: 5px 0; background: #333; color: #fff; text-align: center; font-size: 0.75rem; font-weight: 600; text-decoration: none; transform: rotate(45deg); top: 40px; right: -45px; box-shadow: 0 1px 4px rgba(0,0,0,0.3); pointer-events: auto; transition: background 0.2s; }
+.github-ribbon a:hover { background: #555; }
 </style>
 </head>
 <body>
+<div class="github-ribbon"><a href="https://github.com/zdenecek/perterm-percentiles-fenton">View on GitHub</a></div>
 <div class="container">
 <h1>Fenton 2025 Growth Percentiles</h1>
 <p class="subtitle">Preterm infant growth reference (22–50 weeks gestational age)</p>
