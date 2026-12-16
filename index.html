@@ -73,6 +73,8 @@ td.p50 { color: var(--gray-900); font-weight: 600; } td.p75 { color: #15803d; } 
 .github-ribbon { position: absolute; top: 0; right: 0; overflow: hidden; width: 150px; height: 150px; z-index: 100; pointer-events: none; }
 .github-ribbon a { display: block; position: absolute; width: 200px; padding: 5px 0; background: #333; color: #fff; text-align: center; font-size: 0.75rem; font-weight: 600; text-decoration: none; transform: rotate(45deg); top: 40px; right: -45px; box-shadow: 0 1px 4px rgba(0,0,0,0.3); pointer-events: auto; transition: background 0.2s; }
 .github-ribbon a:hover { background: #555; }
+.data-notice { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--gray-300); color: var(--gray-500); font-size: 0.75rem; line-height: 1.5; }
+.data-notice a { color: inherit; }
 </style>
 </head>
 <body>
@@ -117,6 +119,14 @@ td.p50 { color: var(--gray-900); font-weight: 600; } td.p75 { color: #15803d; } 
 </div>
 
 <div class="tables-container" id="tables"></div>
+<footer class="data-notice">
+  Growth data: Fenton TR, Elmrayed S, Alshaikh BN. <em>Paediatr Perinat Epidemiol</em> 2025;39:543-555
+  (<a href="https://doi.org/10.1111/ppe.70035">doi:10.1111/ppe.70035</a>).
+  The Fenton 2025 data belongs to Dr. Tanis Fenton and the University of Calgary and is not covered by this project's license.
+  This tool is independent and not endorsed by the authors. It is not a medical device; check values against the
+  <a href="https://ucalgary.ca/resource/preterm-growth-chart/preterm-growth-chart">official Fenton tools</a> before clinical use.
+  <a href="https://github.com/zdenecek/perterm-percentiles-fenton/blob/main/DATA_NOTICE.md">Data notice</a>.
+</footer>
 </div>
 
 <script>

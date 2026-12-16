@@ -19,7 +19,7 @@ Deployment to GitHub Pages is automatic on push to `main` via `.github/workflows
 
 ## Architecture
 
-- **`data/fenton2025_lmsdata.csv`** — Source LMS (Lambda-Mu-Sigma) parameters at daily resolution. Origin: https://opendataarchive.github.io/raw-data/fenton2025_lmsdata.csv
+- **`data/fenton2025_lmsdata.csv`** — Source LMS (Lambda-Mu-Sigma) parameters at daily resolution. Origin: third-party extract of the Fenton 2025 clinical calculator (no longer online). Owned by Dr. Fenton / University of Calgary and not covered by LICENSE; see DATA_NOTICE.md and keep the attribution footer in index.html.
 - **`generate_percentiles.py`** — Python script that reads LMS CSV and computes percentile values (P3–P97) using scipy
 - **`index.html`** — Self-contained single-page web app with the LMS data embedded as a JSON array. Computes percentiles client-side using the LMS formula. No build step or dependencies.
 

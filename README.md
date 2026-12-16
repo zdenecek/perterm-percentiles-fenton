@@ -19,10 +19,15 @@ Open `index.html` or visit the [live app](https://zdenecek.github.io/perterm-per
 
 ## Data Source
 
-LMS parameters from:
+LMS parameters of the Fenton 2025 charts:
 
-> Fenton TR, et al. "2025 Fenton Growth Chart Clinical Calculator v1.1.xlsx", University of Calgary.
-> CSV extract: https://opendataarchive.github.io/raw-data/fenton2025_lmsdata.csv
+> Fenton TR, Elmrayed S, Alshaikh BN. Fenton third-generation growth charts of preterm infants without abnormal fetal growth: a systematic review and meta-analysis. *Paediatr Perinat Epidemiol.* 2025;39(6):543-555. https://doi.org/10.1111/ppe.70035
+
+The values come from the "2025 Fenton Growth Chart Clinical Calculator v1.1" spreadsheet (University of Calgary), via a public third-party CSV extract that is no longer online.
+
+**The data is not covered by this repository's license.** It belongs to Dr. Tanis Fenton and the University of Calgary. To get the data for your own use, contact the authors (see the [Fenton growth chart site](https://ucalgary.ca/resource/preterm-growth-chart/preterm-growth-chart)). See [DATA_NOTICE.md](DATA_NOTICE.md).
+
+This project is independent and not endorsed by the authors. It is not a medical device.
 
 The CSV contains 1150 rows with daily resolution (1/7 week steps), covering 22.5–50 weeks gestational age, for boys and girls, across weight (kg), length (cm), and head circumference (cm).
 
